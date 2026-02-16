@@ -1,0 +1,10 @@
+[package]
+name = "microgpt"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+reqwest = { version = "0.12", features = ["blocking"] }
+rand = "0.10.0"
+ndarray = "0.17.2"
+rand_distr = "0.6.0"
